@@ -3817,6 +3817,12 @@
 		(uuid "02fcfb8b-c5dd-4539-89cf-3b62b9447d33")
 	)
 	(junction
+		(at 240.03 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0868b2be-acca-40ff-8018-021b4b88573e")
+	)
+	(junction
 		(at 215.9 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3847,22 +3853,16 @@
 		(uuid "13be228b-ac57-477f-8c0b-0291996d1f78")
 	)
 	(junction
+		(at 248.92 115.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "13e93455-f3ee-4c79-921f-5a9c6c63f8c6")
+	)
+	(junction
 		(at 213.36 120.65)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1a8d4980-3e11-4b20-aafd-2aa791722d0b")
-	)
-	(junction
-		(at 241.3 120.65)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1e36012a-f3ca-47a5-8f10-4e46ea59de15")
-	)
-	(junction
-		(at 240.03 124.46)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1f9927ef-0a68-499d-890c-1279dc679e69")
 	)
 	(junction
 		(at 71.12 27.94)
@@ -3913,16 +3913,16 @@
 		(uuid "304d22c9-b95f-4314-98b6-104df472e398")
 	)
 	(junction
-		(at 241.3 95.25)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "337b9475-138d-43e3-ac4a-746c04f608d6")
-	)
-	(junction
 		(at 196.85 30.48)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "36aa9782-e54e-4bd7-9168-a1d80f9f701c")
+	)
+	(junction
+		(at 241.3 120.65)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "393a1de9-0cfb-4604-9b87-db2d92607b01")
 	)
 	(junction
 		(at 226.06 69.85)
@@ -3935,12 +3935,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "405a8760-886e-41be-a46f-ee5ca7b14a43")
-	)
-	(junction
-		(at 248.92 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "42ae0284-75fd-406b-8665-65aeea042f87")
 	)
 	(junction
 		(at 204.47 140.97)
@@ -3965,6 +3959,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "492a56a7-68d2-459f-90ae-6e3e494d57ff")
+	)
+	(junction
+		(at 251.46 41.91)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4a65bb22-7652-4ec7-89de-f3fee7d4b25e")
 	)
 	(junction
 		(at 77.47 45.72)
@@ -3997,16 +3997,10 @@
 		(uuid "5345e3c4-dfbb-452d-94fb-550bc2c337c0")
 	)
 	(junction
-		(at 243.84 13.97)
+		(at 250.19 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "554af736-61f2-4259-bb65-bdf9e624a8db")
-	)
-	(junction
-		(at 243.84 21.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "55707547-8748-4e6d-8951-d01511fde760")
+		(uuid "54329f17-b336-4b34-b336-f5e3462f3fa7")
 	)
 	(junction
 		(at 86.36 27.94)
@@ -4087,6 +4081,12 @@
 		(uuid "6fe2a512-b6ba-4b8b-8d81-8d2504eefff2")
 	)
 	(junction
+		(at 247.65 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "75d7d0ac-3399-4eb6-8840-fec242865427")
+	)
+	(junction
 		(at 227.33 46.99)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4111,6 +4111,12 @@
 		(uuid "7d2a7580-db9b-47a5-9785-6efb2927380c")
 	)
 	(junction
+		(at 243.84 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f2e55ed-3d08-4f27-8b06-c5e58e54710e")
+	)
+	(junction
 		(at 129.54 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4127,6 +4133,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "821701c6-a034-4b6d-aef3-e78451b409db")
+	)
+	(junction
+		(at 241.3 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "84e470c1-ec0a-40ba-9e7f-558a672a7649")
 	)
 	(junction
 		(at 130.81 147.32)
@@ -4147,12 +4159,6 @@
 		(uuid "8a7020df-24fc-4fdf-ae74-8d7fe35ead75")
 	)
 	(junction
-		(at 250.19 72.39)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8b29250a-9db6-4f7f-bf57-3fb1ffe46fad")
-	)
-	(junction
 		(at 214.63 69.85)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4163,6 +4169,24 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8f504fb4-a11d-42f2-aafe-23a800ce4b84")
+	)
+	(junction
+		(at 242.57 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8fbeedca-a7d9-471c-9073-2987f6e079c6")
+	)
+	(junction
+		(at 240.03 124.46)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "913c8ae4-6bee-45af-8e47-6de181bca2fe")
+	)
+	(junction
+		(at 242.57 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "91dac41f-befa-4a32-8fa0-a5a0992b8515")
 	)
 	(junction
 		(at 193.04 137.16)
@@ -4189,28 +4213,22 @@
 		(uuid "9503bfde-cfaf-4398-acdb-c241d97a6b1b")
 	)
 	(junction
-		(at 247.65 146.05)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "97d24521-7521-4dd8-85b1-cdad47850e24")
-	)
-	(junction
 		(at 186.69 87.63)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "97e319b5-c333-471b-a64c-78b045e21111")
 	)
 	(junction
+		(at 242.57 83.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "99a66b2f-5c0d-4e38-a3fd-eab6e4af4a6c")
+	)
+	(junction
 		(at 99.06 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a32bbac-3475-402d-b815-ce27d5a1bfb1")
-	)
-	(junction
-		(at 240.03 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9d127530-0da1-4599-9093-048600e562a5")
 	)
 	(junction
 		(at 196.85 46.99)
@@ -4247,6 +4265,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a3273c11-4c5a-437d-acbd-30e8b6feec34")
+	)
+	(junction
+		(at 243.84 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a732eb88-74c3-41ca-b233-5df96e010e8f")
 	)
 	(junction
 		(at 267.97 109.22)
@@ -4289,6 +4313,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b0a9b6bd-4a4c-4ae5-b076-77f0917e0732")
+	)
+	(junction
+		(at 241.3 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b24b1425-a63a-402b-86ac-9ca4c47915d7")
 	)
 	(junction
 		(at 207.01 67.31)
@@ -4339,6 +4369,12 @@
 		(uuid "be3a5f80-8f4e-47b2-bbb4-88e2a80353e1")
 	)
 	(junction
+		(at 240.03 157.48)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bec91ac2-1c98-43da-86de-d32e728a619c")
+	)
+	(junction
 		(at 123.19 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4387,28 +4423,10 @@
 		(uuid "d1d8fc25-700c-4993-8b43-984bfb5b8cc2")
 	)
 	(junction
-		(at 241.3 87.63)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db101027-bf04-4a9b-a7cf-052652494c3c")
-	)
-	(junction
-		(at 240.03 157.48)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db484f7d-849b-47d1-a5fa-5ff153bcaaf6")
-	)
-	(junction
 		(at 212.09 143.51)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e70b5d68-33bc-4452-ba4d-9214eeac065f")
-	)
-	(junction
-		(at 242.57 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e941a5e1-47b2-4de2-9fef-b2558ef28cad")
 	)
 	(junction
 		(at 44.45 177.8)
@@ -4423,28 +4441,10 @@
 		(uuid "ef221e75-97f3-47b1-bc96-223851b12313")
 	)
 	(junction
-		(at 251.46 35.56)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "effbebe5-7178-4857-8079-2c6d7afdd421")
-	)
-	(junction
 		(at 55.88 163.83)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f112b878-95db-4df4-a82b-510b51318b74")
-	)
-	(junction
-		(at 242.57 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f115c67e-7e57-4603-92d3-fe5a0a1bf97c")
-	)
-	(junction
-		(at 243.84 46.99)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f24c2654-1aac-42bf-a42e-2489e912311d")
 	)
 	(junction
 		(at 185.42 120.65)
@@ -4459,10 +4459,10 @@
 		(uuid "f5aee211-cc8a-4708-814b-e9157916e26f")
 	)
 	(junction
-		(at 242.57 50.8)
+		(at 243.84 13.97)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "fc0e2874-fdf5-430a-b8aa-1e30144f4678")
+		(uuid "fa75b908-d598-4a98-85e3-c2d664a5d0ad")
 	)
 	(junction
 		(at 120.65 58.42)
@@ -4514,16 +4514,6 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 68.58) (xy 242.57 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "023fd13a-1404-465e-a583-dbbec31dac89")
-	)
-	(wire
-		(pts
 			(xy 184.15 120.65) (xy 185.42 120.65)
 		)
 		(stroke
@@ -4564,6 +4554,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 124.46) (xy 240.03 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "084593fa-f064-42cb-b1f6-7d7c3594851c")
+	)
+	(wire
+		(pts
 			(xy 189.23 13.97) (xy 196.85 13.97)
 		)
 		(stroke
@@ -4571,16 +4571,6 @@
 			(type default)
 		)
 		(uuid "08e777e7-4d5a-4fb5-9cf9-f3abb17d9092")
-	)
-	(wire
-		(pts
-			(xy 236.22 63.5) (xy 234.95 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "095185bf-829f-42a7-b558-66bf7048ae8f")
 	)
 	(wire
 		(pts
@@ -4664,16 +4654,6 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 72.39) (xy 250.19 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1319c961-7e38-4de9-aaa2-de211d9edff7")
-	)
-	(wire
-		(pts
 			(xy 207.01 30.48) (xy 208.28 30.48)
 		)
 		(stroke
@@ -4711,16 +4691,6 @@
 			(type default)
 		)
 		(uuid "15bc4929-f911-4e05-8883-fd4471a1cd01")
-	)
-	(wire
-		(pts
-			(xy 241.3 95.25) (xy 246.38 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "18106619-8e35-4c71-b1df-f0c617f7e090")
 	)
 	(wire
 		(pts
@@ -4784,7 +4754,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 157.48) (xy 255.27 157.48)
+			(xy 223.52 157.48) (xy 240.03 157.48)
 		)
 		(stroke
 			(width 0)
@@ -4834,7 +4804,17 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 72.39) (xy 250.19 78.74)
+			(xy 243.84 33.02) (xy 248.92 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "235bcab0-afbe-4b82-ae3b-28cc588c1299")
+	)
+	(wire
+		(pts
+			(xy 250.19 66.04) (xy 250.19 78.74)
 		)
 		(stroke
 			(width 0)
@@ -4861,6 +4841,16 @@
 			(type default)
 		)
 		(uuid "2437eb9e-1c7e-485e-9102-9a35079fd535")
+	)
+	(wire
+		(pts
+			(xy 242.57 71.12) (xy 242.57 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2461b7f9-ec9b-4f81-9448-947bdd5ab85e")
 	)
 	(wire
 		(pts
@@ -4984,7 +4974,7 @@
 	)
 	(wire
 		(pts
-			(xy 214.63 50.8) (xy 257.81 50.8)
+			(xy 214.63 50.8) (xy 242.57 50.8)
 		)
 		(stroke
 			(width 0)
@@ -5044,6 +5034,16 @@
 	)
 	(wire
 		(pts
+			(xy 243.84 33.02) (xy 243.84 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f7292c0-f7af-44a4-aba7-ea75c6a15567")
+	)
+	(wire
+		(pts
 			(xy 101.6 114.3) (xy 114.3 114.3)
 		)
 		(stroke
@@ -5074,6 +5074,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 144.78) (xy 245.11 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3262ccef-d7b1-4d8c-bff8-ca7953e9b3e3")
+	)
+	(wire
+		(pts
 			(xy 129.54 109.22) (xy 129.54 111.76)
 		)
 		(stroke
@@ -5084,13 +5094,13 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 137.16) (xy 232.41 137.16)
+			(xy 241.3 87.63) (xy 241.3 95.25)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "34fd5dea-3c16-4f64-8884-9edc45434b38")
+		(uuid "35f5c74e-095b-423c-9bce-f5cddda1ae97")
 	)
 	(wire
 		(pts
@@ -5184,16 +5194,6 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 139.7) (xy 247.65 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d4843b5-36d5-4faa-b2b3-1b966587fd59")
-	)
-	(wire
-		(pts
 			(xy 269.24 83.82) (xy 257.81 83.82)
 		)
 		(stroke
@@ -5224,6 +5224,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 106.68) (xy 246.38 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eb638be-01b2-4495-a7e3-58c149f32ba9")
+	)
+	(wire
+		(pts
 			(xy 25.4 41.91) (xy 31.75 41.91)
 		)
 		(stroke
@@ -5231,6 +5241,16 @@
 			(type default)
 		)
 		(uuid "3f56e26e-136b-47be-844a-566510aaf4de")
+	)
+	(wire
+		(pts
+			(xy 240.03 157.48) (xy 255.27 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42092a91-2eae-43cf-bc07-28dae9d80ede")
 	)
 	(wire
 		(pts
@@ -5254,23 +5274,13 @@
 	)
 	(wire
 		(pts
-			(xy 247.65 146.05) (xy 247.65 152.4)
+			(xy 247.65 139.7) (xy 247.65 152.4)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "438084f5-052f-44a9-8205-33cf57c72316")
-	)
-	(wire
-		(pts
-			(xy 240.03 142.24) (xy 240.03 157.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "43971ce5-34e4-49d0-b4d1-ec0103cad532")
 	)
 	(wire
 		(pts
@@ -5281,6 +5291,16 @@
 			(type default)
 		)
 		(uuid "448a16ea-e9fd-493b-80c4-a2ff7e67dc5d")
+	)
+	(wire
+		(pts
+			(xy 240.03 154.94) (xy 240.03 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4597ab32-5c25-438a-9463-22e0cc8a7645")
 	)
 	(wire
 		(pts
@@ -5394,6 +5414,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 144.78) (xy 240.03 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "55765e17-67c1-4f2d-8e0e-c95d1925cbaa")
+	)
+	(wire
+		(pts
 			(xy 146.05 152.4) (xy 147.32 152.4)
 		)
 		(stroke
@@ -5414,17 +5444,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 95.25) (xy 246.38 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5619d895-de97-485d-9692-0fd56f62b605")
-	)
-	(wire
-		(pts
-			(xy 213.36 87.63) (xy 256.54 87.63)
+			(xy 213.36 87.63) (xy 241.3 87.63)
 		)
 		(stroke
 			(width 0)
@@ -5441,6 +5461,16 @@
 			(type default)
 		)
 		(uuid "56bdd3db-eead-460f-94c0-379e9c5faae5")
+	)
+	(wire
+		(pts
+			(xy 248.92 40.64) (xy 248.92 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "582a061d-9eaa-417f-9472-16f25bcb1639")
 	)
 	(wire
 		(pts
@@ -5464,6 +5494,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 83.82) (xy 257.81 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bd70e40-8696-4693-a15d-59ee0f6f33cb")
+	)
+	(wire
+		(pts
 			(xy 194.31 104.14) (xy 196.85 104.14)
 		)
 		(stroke
@@ -5474,7 +5514,7 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 29.21) (xy 251.46 35.56)
+			(xy 251.46 29.21) (xy 251.46 41.91)
 		)
 		(stroke
 			(width 0)
@@ -5594,13 +5634,13 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 31.75) (xy 243.84 46.99)
+			(xy 240.03 124.46) (xy 255.27 124.46)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "62cbfd85-e4cd-4aa2-8880-8934e3efd3aa")
+		(uuid "6423f4a0-dafc-4e55-9b02-ec8a9ac24d79")
 	)
 	(wire
 		(pts
@@ -5664,26 +5704,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 66.04) (xy 250.19 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6bcdf20b-215d-4aa9-a2b0-730c17da0448")
-	)
-	(wire
-		(pts
-			(xy 245.11 132.08) (xy 245.11 138.43)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6c63a9d3-ca19-4941-bbaa-5ebbb1abc5c4")
-	)
-	(wire
-		(pts
 			(xy 224.79 106.68) (xy 213.36 106.68)
 		)
 		(stroke
@@ -5704,16 +5724,6 @@
 	)
 	(wire
 		(pts
-			(xy 251.46 35.56) (xy 251.46 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6d4f0eae-4a2a-4d7f-8fae-7a4dca668b65")
-	)
-	(wire
-		(pts
 			(xy 193.04 151.13) (xy 193.04 157.48)
 		)
 		(stroke
@@ -5724,6 +5734,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 78.74) (xy 250.19 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ee22ec8-8c74-4019-a415-40e64a94bd3e")
+	)
+	(wire
+		(pts
 			(xy 186.69 87.63) (xy 194.31 87.63)
 		)
 		(stroke
@@ -5731,6 +5751,16 @@
 			(type default)
 		)
 		(uuid "6f7054f1-f325-4ffd-9d30-f2bbb22a12f3")
+	)
+	(wire
+		(pts
+			(xy 248.92 41.91) (xy 251.46 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "709e3712-5b3b-493c-bfce-834795aa3130")
 	)
 	(wire
 		(pts
@@ -5794,13 +5824,23 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 63.5) (xy 228.6 63.5)
+			(xy 195.58 63.5) (xy 227.33 63.5)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "73c35aed-96fb-43d2-90a5-2d8bf7dd1fcd")
+	)
+	(wire
+		(pts
+			(xy 241.3 106.68) (xy 246.38 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "73d665d2-ed1b-46de-9767-d4657e1f5554")
 	)
 	(wire
 		(pts
@@ -5841,6 +5881,16 @@
 			(type default)
 		)
 		(uuid "766349a8-c7e4-4a05-ac29-1df463877fa0")
+	)
+	(wire
+		(pts
+			(xy 242.57 80.01) (xy 242.57 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "768d152b-2eed-4efa-98b5-0ee6c17ac78c")
 	)
 	(wire
 		(pts
@@ -5894,16 +5944,6 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 105.41) (xy 241.3 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7af51f66-725e-44a0-9478-fe66e18a80ab")
-	)
-	(wire
-		(pts
 			(xy 266.7 148.59) (xy 266.7 146.05)
 		)
 		(stroke
@@ -5924,13 +5964,13 @@
 	)
 	(wire
 		(pts
-			(xy 242.57 58.42) (xy 247.65 58.42)
+			(xy 241.3 118.11) (xy 241.3 120.65)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7db5f42c-1321-4670-9efc-4e08fd6158d0")
+		(uuid "7e46cfdf-3430-4ef7-8c1b-2155f7a4d9c8")
 	)
 	(wire
 		(pts
@@ -6054,7 +6094,7 @@
 	)
 	(wire
 		(pts
-			(xy 193.04 137.16) (xy 226.06 137.16)
+			(xy 193.04 137.16) (xy 224.79 137.16)
 		)
 		(stroke
 			(width 0)
@@ -6084,6 +6124,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 105.41) (xy 241.3 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "89fa95f6-c8ad-4896-a9fa-564d509784a1")
+	)
+	(wire
+		(pts
 			(xy 119.38 58.42) (xy 120.65 58.42)
 		)
 		(stroke
@@ -6094,6 +6144,16 @@
 	)
 	(wire
 		(pts
+			(xy 241.3 120.65) (xy 256.54 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ac80252-0143-4741-a3ef-a60cf428fd2b")
+	)
+	(wire
+		(pts
 			(xy 269.24 74.93) (xy 269.24 72.39)
 		)
 		(stroke
@@ -6101,16 +6161,6 @@
 			(type default)
 		)
 		(uuid "8b742fee-666b-4bb7-bde3-2fe9b74ce304")
-	)
-	(wire
-		(pts
-			(xy 246.38 109.22) (xy 248.92 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8cbc0494-73d2-4b0f-975c-51918a8cb1c2")
 	)
 	(wire
 		(pts
@@ -6161,6 +6211,16 @@
 			(type default)
 		)
 		(uuid "92190886-3d46-4d10-b639-55df90874e57")
+	)
+	(wire
+		(pts
+			(xy 242.57 68.58) (xy 242.57 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "934070aa-cd7b-4d23-b28c-8b63d4e9268e")
 	)
 	(wire
 		(pts
@@ -6224,6 +6284,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 50.8) (xy 257.81 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "970c62d4-1c0e-48c4-a0a7-0db80613a1ca")
+	)
+	(wire
+		(pts
 			(xy 195.58 67.31) (xy 198.12 67.31)
 		)
 		(stroke
@@ -6234,7 +6304,7 @@
 	)
 	(wire
 		(pts
-			(xy 196.85 26.67) (xy 229.87 26.67)
+			(xy 196.85 26.67) (xy 228.6 26.67)
 		)
 		(stroke
 			(width 0)
@@ -6264,16 +6334,6 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 21.59) (xy 248.92 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9bf3cd3d-938c-4d66-84a0-d54dd06f0cb5")
-	)
-	(wire
-		(pts
 			(xy 266.7 146.05) (xy 266.7 142.24)
 		)
 		(stroke
@@ -6281,6 +6341,16 @@
 			(type default)
 		)
 		(uuid "9c482f75-d5a0-464c-b27b-31ad76ed5f02")
+	)
+	(wire
+		(pts
+			(xy 245.11 152.4) (xy 247.65 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9cb57879-1822-48a0-9602-38f6863fdc9d")
 	)
 	(wire
 		(pts
@@ -6334,6 +6404,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 71.12) (xy 247.65 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3fbdc90-d388-480a-8207-d72cf30751b5")
+	)
+	(wire
+		(pts
 			(xy 226.06 69.85) (xy 226.06 72.39)
 		)
 		(stroke
@@ -6341,16 +6421,6 @@
 			(type default)
 		)
 		(uuid "a4a5183d-c0ba-4c10-8ac3-de6cba9cec01")
-	)
-	(wire
-		(pts
-			(xy 248.92 102.87) (xy 248.92 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a720ced2-76e1-4899-919e-0d6fa0e3e68c")
 	)
 	(wire
 		(pts
@@ -6524,16 +6594,6 @@
 	)
 	(wire
 		(pts
-			(xy 237.49 26.67) (xy 236.22 26.67)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b32436fb-8557-497a-b144-ccba8a9031f0")
-	)
-	(wire
-		(pts
 			(xy 118.11 45.72) (xy 102.87 45.72)
 		)
 		(stroke
@@ -6551,6 +6611,16 @@
 			(type default)
 		)
 		(uuid "b4274ce4-031d-4fa8-8d4e-dfb0fe7454fd")
+	)
+	(wire
+		(pts
+			(xy 241.3 87.63) (xy 256.54 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b42765d5-de16-46c0-91d6-ede5f0027ea9")
 	)
 	(wire
 		(pts
@@ -6584,6 +6654,16 @@
 	)
 	(wire
 		(pts
+			(xy 242.57 50.8) (xy 242.57 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7533bef-b425-4af4-bba6-52d630ad4425")
+	)
+	(wire
+		(pts
 			(xy 86.36 29.21) (xy 86.36 27.94)
 		)
 		(stroke
@@ -6591,6 +6671,16 @@
 			(type default)
 		)
 		(uuid "b757f9d7-6a62-4ab6-bc67-b5b4f8e0022a")
+	)
+	(wire
+		(pts
+			(xy 243.84 45.72) (xy 243.84 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7ad2923-5540-44c1-b60f-777935821996")
 	)
 	(wire
 		(pts
@@ -6634,7 +6724,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 120.65) (xy 256.54 120.65)
+			(xy 224.79 120.65) (xy 241.3 120.65)
 		)
 		(stroke
 			(width 0)
@@ -6654,6 +6744,16 @@
 	)
 	(wire
 		(pts
+			(xy 240.03 142.24) (xy 240.03 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0cd7311-fe46-4226-ae7e-105dfb5df6bf")
+	)
+	(wire
+		(pts
 			(xy 212.09 153.67) (xy 212.09 157.48)
 		)
 		(stroke
@@ -6664,23 +6764,13 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 83.82) (xy 257.81 83.82)
+			(xy 226.06 83.82) (xy 242.57 83.82)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "c180c0c0-a646-44f9-854d-23aeeec0e998")
-	)
-	(wire
-		(pts
-			(xy 240.03 132.08) (xy 245.11 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c470f0b1-84e3-4a29-8c50-e12dfaa55de1")
 	)
 	(wire
 		(pts
@@ -6784,7 +6874,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 109.22) (xy 248.92 115.57)
+			(xy 248.92 102.87) (xy 248.92 115.57)
 		)
 		(stroke
 			(width 0)
@@ -6811,6 +6901,16 @@
 			(type default)
 		)
 		(uuid "cdbcab11-6c8a-421b-9b84-ebfe9d0a2b8a")
+	)
+	(wire
+		(pts
+			(xy 241.3 106.68) (xy 241.3 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cde49881-ba7f-41fb-84ed-06dbd1cebb1c")
 	)
 	(wire
 		(pts
@@ -6914,6 +7014,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 152.4) (xy 248.92 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5551976-fc77-4fe7-8da1-e46f585d0787")
+	)
+	(wire
+		(pts
 			(xy 224.79 104.14) (xy 224.79 106.68)
 		)
 		(stroke
@@ -6941,6 +7051,16 @@
 			(type default)
 		)
 		(uuid "d8a437e3-14ae-42d2-bced-b507a00629f8")
+	)
+	(wire
+		(pts
+			(xy 243.84 13.97) (xy 243.84 21.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d90cf3a4-556f-45f6-887e-d0d4ce6bfdd7")
 	)
 	(wire
 		(pts
@@ -6974,6 +7094,16 @@
 	)
 	(wire
 		(pts
+			(xy 246.38 115.57) (xy 248.92 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "de614d58-00d4-48eb-aba0-c7aeda4610e5")
+	)
+	(wire
+		(pts
 			(xy 255.27 146.05) (xy 255.27 147.32)
 		)
 		(stroke
@@ -6981,16 +7111,6 @@
 			(type default)
 		)
 		(uuid "df61edb0-fe72-4c22-be9d-a66999a02de9")
-	)
-	(wire
-		(pts
-			(xy 234.95 100.33) (xy 233.68 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e27e1121-f4f5-42a6-8fb4-a047009e241d")
 	)
 	(wire
 		(pts
@@ -7041,16 +7161,6 @@
 			(type default)
 		)
 		(uuid "e7685d41-e3ed-4b91-9a3e-67a81d99bd61")
-	)
-	(wire
-		(pts
-			(xy 247.65 58.42) (xy 247.65 64.77)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e7b6a4bd-457c-4b58-b53a-d828b0447315")
 	)
 	(wire
 		(pts
@@ -7114,33 +7224,13 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 35.56) (xy 251.46 35.56)
+			(xy 243.84 31.75) (xy 243.84 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "eda103c3-5092-4116-9347-40da840cfd8a")
-	)
-	(wire
-		(pts
-			(xy 243.84 21.59) (xy 248.92 21.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "edbe177a-ba0f-4dcd-9fcf-f8634c72f295")
-	)
-	(wire
-		(pts
-			(xy 245.11 146.05) (xy 247.65 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "edfb951f-e831-4967-a327-40188cc8364e")
+		(uuid "ed82059c-5578-4dc7-8b4e-4b0ac018dc93")
 	)
 	(wire
 		(pts
@@ -7234,7 +7324,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 124.46) (xy 255.27 124.46)
+			(xy 212.09 124.46) (xy 240.03 124.46)
 		)
 		(stroke
 			(width 0)
@@ -7304,7 +7394,7 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 100.33) (xy 227.33 100.33)
+			(xy 194.31 100.33) (xy 226.06 100.33)
 		)
 		(stroke
 			(width 0)
@@ -10849,7 +10939,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 233.68 26.67 270)
+		(at 232.41 26.67 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10859,7 +10949,7 @@
 		(dnp no)
 		(uuid "18b3e959-6770-49c5-b41f-94d32bbfca66")
 		(property "Reference" "R21"
-			(at 232.156 28.956 90)
+			(at 230.886 28.956 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10870,7 +10960,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 231.394 26.67 90)
+			(at 230.124 26.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10881,7 +10971,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 233.68 24.892 90)
+			(at 232.41 24.892 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10892,7 +10982,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.68 26.67 0)
+			(at 232.41 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10903,7 +10993,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 233.68 26.67 0)
+			(at 232.41 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11283,115 +11373,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:2N3904")
-		(at 237.49 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1de348a2-3f6b-4030-b172-0304f4c27bf8")
-		(property "Reference" "Q31"
-			(at 242.824 133.35 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2N3904"
-			(at 242.57 135.382 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
-			(at 242.57 139.065 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
-			(at 237.49 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
-			(at 237.49 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "NPN"
-			(at 237.49 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=E 2=B 3=C"
-			(at 237.49 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a70bf741-f3fc-4b02-ab8f-b0b00e83814e")
-		)
-		(pin "1"
-			(uuid "88b31204-daec-4dd5-834e-a409fc00a23f")
-		)
-		(pin "3"
-			(uuid "ce8e67f2-d5a4-4243-ac26-5a344ff0f6ae")
-		)
-		(instances
-			(project "OptoLevelShifter"
-				(path "/e4ef9058-b528-44d1-ba1e-4923bd7f238f"
-					(reference "Q31")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 187.96 40.64 180)
 		(unit 1)
@@ -11474,7 +11455,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 247.65 68.58 180)
+		(at 247.65 74.93 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11484,7 +11465,7 @@
 		(dnp no)
 		(uuid "20fe7257-bb3d-4677-b80f-975922763d96")
 		(property "Reference" "R17"
-			(at 245.364 67.056 90)
+			(at 245.364 73.406 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11495,7 +11476,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 247.65 66.802 90)
+			(at 247.65 73.152 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11506,7 +11487,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 249.428 68.58 90)
+			(at 249.428 74.93 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11517,7 +11498,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 247.65 68.58 0)
+			(at 247.65 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11528,7 +11509,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 247.65 68.58 0)
+			(at 247.65 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12835,115 +12816,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:2N3904")
-		(at 240.03 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3ecf7ea1-df47-42fb-a48f-fe3b3cddd915")
-		(property "Reference" "Q19"
-			(at 245.364 59.69 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2N3904"
-			(at 245.11 61.722 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
-			(at 245.11 65.405 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
-			(at 240.03 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
-			(at 240.03 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "NPN"
-			(at 240.03 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=E 2=B 3=C"
-			(at 240.03 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "deb8aa10-b02d-4944-bcca-4008c99bc24a")
-		)
-		(pin "1"
-			(uuid "7a6e09ae-c8b5-4734-a6c7-248cb43ec317")
-		)
-		(pin "3"
-			(uuid "8f3866f7-927b-463f-8be2-2509f31fcc1e")
-		)
-		(instances
-			(project "OptoLevelShifter"
-				(path "/e4ef9058-b528-44d1-ba1e-4923bd7f238f"
-					(reference "Q19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:D")
 		(at 123.19 171.45 270)
 		(mirror x)
@@ -13953,7 +13825,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 229.87 137.16 270)
+		(at 228.6 137.16 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13963,7 +13835,7 @@
 		(dnp no)
 		(uuid "61245291-40ee-4554-a058-1828623412bc")
 		(property "Reference" "R61"
-			(at 228.346 139.446 90)
+			(at 227.076 139.446 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13974,7 +13846,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 227.584 137.16 90)
+			(at 226.314 137.16 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13985,7 +13857,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 229.87 135.382 90)
+			(at 228.6 135.382 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13996,7 +13868,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 229.87 137.16 0)
+			(at 228.6 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14007,7 +13879,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 229.87 137.16 0)
+			(at 228.6 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14325,115 +14197,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:2N3904")
-		(at 238.76 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "66ee3e31-acb9-4684-8d77-0974c4ab4daa")
-		(property "Reference" "Q25"
-			(at 244.094 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2N3904"
-			(at 243.84 98.552 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
-			(at 243.84 102.235 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
-			(at 238.76 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
-			(at 238.76 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "NPN"
-			(at 238.76 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=E 2=B 3=C"
-			(at 238.76 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b9fda4d5-45c0-47bb-99f7-4291e8c48647")
-		)
-		(pin "1"
-			(uuid "861fb52b-bc13-4cb9-80dc-23d308b7b96f")
-		)
-		(pin "3"
-			(uuid "9baa1b18-c77d-41f6-a173-2118a2955a91")
-		)
-		(instances
-			(project "OptoLevelShifter"
-				(path "/e4ef9058-b528-44d1-ba1e-4923bd7f238f"
-					(reference "Q25")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 223.52 149.86 0)
 		(unit 1)
@@ -14592,115 +14355,6 @@
 			(project "OptoLevelShifter"
 				(path "/e4ef9058-b528-44d1-ba1e-4923bd7f238f"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Transistor_BJT:2N3904")
-		(at 241.3 26.67 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6b9d3f27-7fae-40c4-97bb-5144935ee9cb")
-		(property "Reference" "Q15"
-			(at 246.634 22.86 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2N3904"
-			(at 246.38 24.892 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
-			(at 246.38 28.575 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3903-D.PDF"
-			(at 241.3 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, TO-92"
-			(at 241.3 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Device" "NPN"
-			(at 241.3 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sim.Pins" "1=E 2=B 3=C"
-			(at 241.3 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e7a6dca0-c8ec-4855-b7e6-d33a02769d03")
-		)
-		(pin "1"
-			(uuid "c4c47ced-08f0-400d-ae64-f2d5621bf34a")
-		)
-		(pin "3"
-			(uuid "def650a7-9e87-40c8-ab0b-8bb27e35898e")
-		)
-		(instances
-			(project "OptoLevelShifter"
-				(path "/e4ef9058-b528-44d1-ba1e-4923bd7f238f"
-					(reference "Q15")
 					(unit 1)
 				)
 			)
@@ -15160,7 +14814,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 243.84 17.78 0)
+		(at 243.84 41.91 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15170,7 +14824,7 @@
 		(dnp no)
 		(uuid "7a2c6f3b-9af7-437f-8502-f5c60f9d7ef7")
 		(property "Reference" "R22"
-			(at 246.126 19.304 90)
+			(at 241.554 40.386 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15181,7 +14835,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 243.84 19.558 90)
+			(at 243.84 40.132 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15192,7 +14846,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 242.062 17.78 90)
+			(at 245.618 41.91 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15203,7 +14857,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 243.84 17.78 0)
+			(at 243.84 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15214,7 +14868,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 243.84 17.78 0)
+			(at 243.84 41.91 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15322,7 +14976,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 241.3 91.44 0)
+		(at 241.3 114.3 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15332,7 +14986,7 @@
 		(dnp no)
 		(uuid "7ce3f284-8db4-40bc-82d3-c6f5deec1947")
 		(property "Reference" "R54"
-			(at 243.586 92.964 90)
+			(at 239.014 112.776 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15343,7 +14997,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 241.3 93.218 90)
+			(at 241.3 112.522 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15354,7 +15008,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 239.522 91.44 90)
+			(at 243.078 114.3 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15365,7 +15019,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 241.3 91.44 0)
+			(at 241.3 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15376,7 +15030,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 241.3 91.44 0)
+			(at 241.3 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15403,7 +15057,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 231.14 100.33 270)
+		(at 229.87 100.33 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15413,7 +15067,7 @@
 		(dnp no)
 		(uuid "7fd32860-8e79-47f3-8f22-943a072afe31")
 		(property "Reference" "R53"
-			(at 229.616 102.616 90)
+			(at 228.346 102.616 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15424,7 +15078,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 228.854 100.33 90)
+			(at 227.584 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15435,7 +15089,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 231.14 98.552 90)
+			(at 229.87 98.552 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15446,7 +15100,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 231.14 100.33 0)
+			(at 229.87 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15457,7 +15111,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 231.14 100.33 0)
+			(at 229.87 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15484,7 +15138,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 246.38 105.41 180)
+		(at 246.38 111.76 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15494,7 +15148,7 @@
 		(dnp no)
 		(uuid "82128809-8242-4491-8602-e17779ae1a61")
 		(property "Reference" "R55"
-			(at 244.094 103.886 90)
+			(at 244.094 110.236 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15505,7 +15159,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 246.38 103.632 90)
+			(at 246.38 109.982 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15516,7 +15170,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 248.158 105.41 90)
+			(at 248.158 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15527,7 +15181,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 246.38 105.41 0)
+			(at 246.38 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15538,7 +15192,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 246.38 105.41 0)
+			(at 246.38 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15756,7 +15410,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 240.03 128.27 0)
+		(at 240.03 151.13 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15766,7 +15420,7 @@
 		(dnp no)
 		(uuid "8945966d-2600-4558-8060-bdddd82469c0")
 		(property "Reference" "R62"
-			(at 242.316 129.794 90)
+			(at 237.744 149.606 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15777,7 +15431,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 240.03 130.048 90)
+			(at 240.03 149.352 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15788,7 +15442,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 238.252 128.27 90)
+			(at 241.808 151.13 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15799,7 +15453,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 240.03 128.27 0)
+			(at 240.03 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15810,7 +15464,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 240.03 128.27 0)
+			(at 240.03 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17268,6 +16922,116 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_BJT:2N3906")
+		(at 240.03 63.5 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b5cc4540-f8f8-48c0-8368-e4f3235bc7d1")
+		(property "Reference" "Q19"
+			(at 245.11 64.7701 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N3906"
+			(at 245.11 62.2301 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
+			(at 245.11 61.595 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3906-D.PDF"
+			(at 240.03 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, TO-92"
+			(at 240.03 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "PNP"
+			(at 240.03 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 240.03 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6ec7b030-23aa-450d-95c0-1b771ce59673")
+		)
+		(pin "2"
+			(uuid "d139c016-9a2c-41dd-8d07-2def986e0dba")
+		)
+		(pin "3"
+			(uuid "63e16678-21ca-47df-abe0-94f49f048933")
+		)
+		(instances
+			(project "OptoLevelShifter"
+				(path "/e4ef9058-b528-44d1-ba1e-4923bd7f238f"
+					(reference "Q19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 81.28 171.45 0)
 		(unit 1)
@@ -17644,6 +17408,226 @@
 		)
 	)
 	(symbol
+		(lib_id "Transistor_BJT:2N3906")
+		(at 237.49 137.16 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c0f4a213-7dcd-409d-a9ea-bd911a0b8a31")
+		(property "Reference" "Q31"
+			(at 242.57 138.4301 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N3906"
+			(at 242.57 135.8901 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
+			(at 242.57 135.255 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3906-D.PDF"
+			(at 237.49 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, TO-92"
+			(at 237.49 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "PNP"
+			(at 237.49 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 237.49 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7779947d-dd7e-4475-af2d-1ed369cb587c")
+		)
+		(pin "2"
+			(uuid "60b8f51b-458d-4f73-b47f-485f3a2b9f9d")
+		)
+		(pin "3"
+			(uuid "64182d32-b151-4d1e-8bed-7e4d57cd9ccb")
+		)
+		(instances
+			(project "OptoLevelShifter"
+				(path "/e4ef9058-b528-44d1-ba1e-4923bd7f238f"
+					(reference "Q31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:2N3906")
+		(at 238.76 100.33 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "c105482e-d3dc-4059-9149-d6fea30dba4b")
+		(property "Reference" "Q25"
+			(at 243.84 101.6001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N3906"
+			(at 243.84 99.0601 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
+			(at 243.84 98.425 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3906-D.PDF"
+			(at 238.76 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, TO-92"
+			(at 238.76 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "PNP"
+			(at 238.76 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 238.76 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "39a0aff1-f300-48b4-a74d-528ddc7921e2")
+		)
+		(pin "2"
+			(uuid "055a510b-6f14-488f-8d19-7d981ee53bfb")
+		)
+		(pin "3"
+			(uuid "1555b2ae-742f-4c72-b1c9-b25f92e5cbef")
+		)
+		(instances
+			(project "OptoLevelShifter"
+				(path "/e4ef9058-b528-44d1-ba1e-4923bd7f238f"
+					(reference "Q25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_BJT:2N3904")
 		(at 212.09 55.88 0)
 		(unit 1)
@@ -17954,7 +17938,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 245.11 142.24 180)
+		(at 245.11 148.59 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17964,7 +17948,7 @@
 		(dnp no)
 		(uuid "c7b04bed-d2e4-435b-9c84-3f1cbf2b9ef6")
 		(property "Reference" "R63"
-			(at 242.824 140.716 90)
+			(at 242.824 147.066 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17975,7 +17959,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 245.11 140.462 90)
+			(at 245.11 146.812 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17986,7 +17970,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 246.888 142.24 90)
+			(at 246.888 148.59 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17997,7 +17981,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 245.11 142.24 0)
+			(at 245.11 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18008,7 +17992,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 245.11 142.24 0)
+			(at 245.11 148.59 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18776,7 +18760,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 242.57 54.61 0)
+		(at 242.57 76.2 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18786,7 +18770,7 @@
 		(dnp no)
 		(uuid "d9fb6b1e-a004-4df4-a518-1d717d860ffc")
 		(property "Reference" "R35"
-			(at 244.856 56.134 90)
+			(at 240.284 74.676 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18797,7 +18781,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 242.57 56.388 90)
+			(at 242.57 74.422 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18808,7 +18792,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 240.792 54.61 90)
+			(at 244.348 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18819,7 +18803,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 242.57 54.61 0)
+			(at 242.57 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18830,7 +18814,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 242.57 54.61 0)
+			(at 242.57 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19563,7 +19547,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 232.41 63.5 270)
+		(at 231.14 63.5 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19573,7 +19557,7 @@
 		(dnp no)
 		(uuid "e3172a03-7059-4935-ba95-5fcf2a3f2c98")
 		(property "Reference" "R34"
-			(at 230.886 65.786 90)
+			(at 229.616 65.786 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19584,7 +19568,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 230.124 63.5 90)
+			(at 228.854 63.5 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19595,7 +19579,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 232.41 61.722 90)
+			(at 231.14 61.722 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19606,7 +19590,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 232.41 63.5 0)
+			(at 231.14 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19617,7 +19601,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 232.41 63.5 0)
+			(at 231.14 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20130,7 +20114,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 248.92 31.75 180)
+		(at 248.92 36.83 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -20140,7 +20124,7 @@
 		(dnp no)
 		(uuid "f017b91a-5a56-4e0d-89f7-dcbd931f0984")
 		(property "Reference" "R16"
-			(at 246.634 30.226 90)
+			(at 246.634 35.306 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20151,7 +20135,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 248.92 29.972 90)
+			(at 248.92 35.052 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20162,7 +20146,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
-			(at 250.698 31.75 90)
+			(at 250.698 36.83 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20173,7 +20157,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 31.75 0)
+			(at 248.92 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20184,7 +20168,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 248.92 31.75 0)
+			(at 248.92 36.83 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20394,6 +20378,116 @@
 			(project "OptoLevelShifter"
 				(path "/e4ef9058-b528-44d1-ba1e-4923bd7f238f"
 					(reference "Q34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Transistor_BJT:2N3906")
+		(at 241.3 26.67 0)
+		(mirror x)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f3d246b6-d51d-4fb5-b8bd-26e581b23a61")
+		(property "Reference" "Q15"
+			(at 246.38 27.9401 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2N3906"
+			(at 246.38 25.4001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_THT:TO-92_Inline_Wide"
+			(at 246.38 24.765 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.onsemi.com/pub/Collateral/2N3906-D.PDF"
+			(at 241.3 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-0.2A Ic, -40V Vce, Small Signal PNP Transistor, TO-92"
+			(at 241.3 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "PNP"
+			(at 241.3 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=E 2=B 3=C"
+			(at 241.3 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "543da831-5557-4a2c-8fbe-a7f4ce7ef737")
+		)
+		(pin "2"
+			(uuid "e8f68478-5822-4ad6-bc36-669750ac7368")
+		)
+		(pin "3"
+			(uuid "82e92c49-790a-495c-95b9-049bb6fb3b8c")
+		)
+		(instances
+			(project "OptoLevelShifter"
+				(path "/e4ef9058-b528-44d1-ba1e-4923bd7f238f"
+					(reference "Q15")
 					(unit 1)
 				)
 			)
