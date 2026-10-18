@@ -6820,7 +6820,7 @@
 	)
 	(global_label "POSOUTS1O4"
 		(shape input)
-		(at 39.37 129.54 180)
+		(at 39.37 132.08 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6830,7 +6830,7 @@
 		)
 		(uuid "001b3d5a-2fc5-4f1b-951e-512d2f81b8d7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.9872 129.54 0)
+			(at 23.9872 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6868,7 +6868,7 @@
 	)
 	(global_label "POSOUTS1O1"
 		(shape input)
-		(at 275.59 33.02 90)
+		(at 232.41 31.75 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6878,7 +6878,7 @@
 		)
 		(uuid "0407cd1e-2ac9-41a0-9554-52ef0a370f50")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 275.59 17.6372 90)
+			(at 232.41 16.3672 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6916,7 +6916,7 @@
 	)
 	(global_label "POSOUTS1O1"
 		(shape input)
-		(at 39.37 144.78 180)
+		(at 39.37 147.32 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6926,7 +6926,7 @@
 		)
 		(uuid "06c35eb3-77e8-4c08-8d41-e2a5694c30a1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.9872 144.78 0)
+			(at 23.9872 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6988,7 +6988,7 @@
 	)
 	(global_label "POSOUTS1O2"
 		(shape input)
-		(at 39.37 139.7 180)
+		(at 39.37 142.24 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -6998,7 +6998,7 @@
 		)
 		(uuid "1c5c4469-6f5e-4b71-bbc0-16c7dc141c54")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.9872 139.7 0)
+			(at 23.9872 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7036,7 +7036,7 @@
 	)
 	(global_label "NEGOUTS1O3"
 		(shape input)
-		(at 39.37 137.16 180)
+		(at 39.37 134.62 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7046,7 +7046,7 @@
 		)
 		(uuid "1d59a4c8-edfe-4bdb-9674-e6aabcf99d9f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 24.0477 137.16 0)
+			(at 24.0477 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7204,7 +7204,7 @@
 	)
 	(global_label "NEGOUTS1O4"
 		(shape input)
-		(at 228.6 142.24 90)
+		(at 271.78 143.51 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7214,7 +7214,7 @@
 		)
 		(uuid "276388b6-64fc-4510-b2f8-36b1d65a351e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 228.6 126.9177 90)
+			(at 271.78 128.1877 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7372,7 +7372,7 @@
 	)
 	(global_label "NEGOUTS1O2"
 		(shape input)
-		(at 231.14 68.58 90)
+		(at 274.32 69.85 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7382,7 +7382,7 @@
 		)
 		(uuid "417bf1b7-cd91-454e-a78e-11ee55bf1775")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.14 53.2577 90)
+			(at 274.32 54.5277 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7588,7 +7588,7 @@
 	)
 	(global_label "NEGOUTS1O4"
 		(shape input)
-		(at 39.37 132.08 180)
+		(at 39.37 129.54 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7598,7 +7598,7 @@
 		)
 		(uuid "58881934-14c4-4c02-b915-395e3fe039f3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 24.0477 132.08 0)
+			(at 24.0477 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7612,7 +7612,7 @@
 	)
 	(global_label "NEGOUTS1O2"
 		(shape input)
-		(at 39.37 142.24 180)
+		(at 39.37 139.7 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7622,7 +7622,7 @@
 		)
 		(uuid "589faec2-8e77-4a1a-bafb-3bd7fb0adc68")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 24.0477 142.24 0)
+			(at 24.0477 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7732,7 +7732,7 @@
 	)
 	(global_label "POSOUTS1O3"
 		(shape input)
-		(at 273.05 106.68 90)
+		(at 229.87 105.41 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7742,7 +7742,7 @@
 		)
 		(uuid "6b802184-e3dc-4955-bd5a-b83ee7f23e68")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 273.05 91.2972 90)
+			(at 229.87 90.0272 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7876,7 +7876,7 @@
 	)
 	(global_label "POSOUTS1O3"
 		(shape input)
-		(at 39.37 134.62 180)
+		(at 39.37 137.16 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7886,7 +7886,7 @@
 		)
 		(uuid "77daa6cc-a9b3-4ecc-b67a-efd5f852665d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 23.9872 134.62 0)
+			(at 23.9872 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7924,7 +7924,7 @@
 	)
 	(global_label "POSOUTS1O2"
 		(shape input)
-		(at 274.32 69.85 90)
+		(at 231.14 68.58 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -7934,7 +7934,7 @@
 		)
 		(uuid "7c181d6d-3b44-456f-bf98-be814b00c770")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 274.32 54.4672 90)
+			(at 231.14 53.1972 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8092,7 +8092,7 @@
 	)
 	(global_label "NEGOUTS1O1"
 		(shape input)
-		(at 39.37 147.32 180)
+		(at 39.37 144.78 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8102,7 +8102,7 @@
 		)
 		(uuid "99651f1d-aee7-4da4-a998-a7723d046fd8")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 24.0477 147.32 0)
+			(at 24.0477 144.78 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8164,7 +8164,7 @@
 	)
 	(global_label "POSOUTS1O4"
 		(shape input)
-		(at 271.78 143.51 90)
+		(at 228.6 142.24 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8174,7 +8174,7 @@
 		)
 		(uuid "9d5cffc6-200c-425c-a06f-83617e520ecc")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 271.78 128.1272 90)
+			(at 228.6 126.8572 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8188,7 +8188,7 @@
 	)
 	(global_label "NEGOUTS1O1"
 		(shape input)
-		(at 232.41 31.75 90)
+		(at 275.59 33.02 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8198,7 +8198,7 @@
 		)
 		(uuid "a35e1301-0dfa-4485-be44-ad982b539dda")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 232.41 16.4277 90)
+			(at 275.59 17.6977 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8404,7 +8404,7 @@
 	)
 	(global_label "NEGOUTS1O3"
 		(shape input)
-		(at 229.87 105.41 90)
+		(at 273.05 106.68 90)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8414,7 +8414,7 @@
 		)
 		(uuid "cc1d9443-b50f-474e-acce-cffb8274b019")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 229.87 90.0877 90)
+			(at 273.05 91.3577 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
