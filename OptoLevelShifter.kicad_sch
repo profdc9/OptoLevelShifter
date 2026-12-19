@@ -10253,8 +10253,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 185.42 112.522 90)
+		(property "Value" "1k"
+			(at 185.42 113.284 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11394,8 +11394,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 187.96 38.862 90)
+		(property "Value" "1k"
+			(at 187.96 39.624 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11637,8 +11637,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100R"
-			(at 129.54 102.87 90)
+		(property "Value" "1k"
+			(at 129.54 104.394 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16154,8 +16154,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100R"
-			(at 128.27 66.04 90)
+		(property "Value" "1k"
+			(at 128.524 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16640,7 +16640,7 @@
 				)
 			)
 		)
-		(property "Value" "PC817"
+		(property "Value" "PC817C"
 			(at 137.16 107.95 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17869,7 +17869,7 @@
 				)
 			)
 		)
-		(property "Value" "PC817"
+		(property "Value" "PC817C"
 			(at 138.43 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18039,7 +18039,7 @@
 				)
 			)
 		)
-		(property "Value" "PC817"
+		(property "Value" "PC817C"
 			(at 138.43 180.34 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18508,8 +18508,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 184.15 149.352 90)
+		(property "Value" "1k"
+			(at 184.15 150.368 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18861,8 +18861,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
-			(at 186.69 75.692 90)
+		(property "Value" "1k"
+			(at 186.69 76.454 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19104,8 +19104,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100R"
-			(at 130.81 138.43 90)
+		(property "Value" "1k"
+			(at 130.81 139.954 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20515,7 +20515,7 @@
 				)
 			)
 		)
-		(property "Value" "PC817"
+		(property "Value" "PC817C"
 			(at 135.89 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20604,8 +20604,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100R"
-			(at 130.81 175.26 90)
+		(property "Value" "1k"
+			(at 130.81 176.784 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
