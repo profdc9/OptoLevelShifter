@@ -44,3 +44,6 @@ board/fp-info-cache
 
 # Kept locally as a reference for the rewrite; not part of the project
 Code/old-project/
+
+# Python bytecode cache
+__pycache__/
