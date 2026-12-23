@@ -11,7 +11,7 @@
 .param VB=24           ; supply of the output side
 .param VIH=3.3         ; input high level
 .param VTH=1.65        ; threshold set by RV1
-.param RLED=1k         ; R49 as built; 220 is the proposed change
+.param RLED=220        ; R49; the original 1k did not switch, on the bench or here
 .param CTR=3           ; PC817C transfer ratio at 5 mA (rank C is 2 to 4)
 .param THALF=500u      ; time spent at each input level
 

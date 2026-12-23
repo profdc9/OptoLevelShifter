@@ -11637,8 +11637,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 129.54 104.394 90)
+		(property "Value" "220R"
+			(at 129.54 102.87 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16154,8 +16154,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 128.524 67.564 90)
+		(property "Value" "220R"
+			(at 128.27 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19104,8 +19104,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 130.81 139.954 90)
+		(property "Value" "220R"
+			(at 130.81 138.43 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20604,8 +20604,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 130.81 176.784 90)
+		(property "Value" "220R"
+			(at 131.064 175.26 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
