@@ -1,0 +1,138 @@
+* OptoLevelShifter: one complete channel, input terminal to OUT+ and OUT-
+*
+*   ngspice -b full-channel.cir      results as text
+*   ngspice full-channel.cir         same, then plots
+*
+* Part numbers are side 1 -> 2, channel 1.  All eight channels are the same.
+* For side 2 -> 1 swap VA and VB and set VIH to the voltage driving the input.
+* The real sides are isolated; here both use node 0 as their V-.
+
+.param VA=5            ; supply of the input (LED) side
+.param VB=24           ; supply of the output side
+.param VIH=3.3         ; input high level
+.param VTH=1.65        ; threshold set by RV1
+.param RLED=1k         ; R49 as built; 220 is the proposed change
+.param CTR=3           ; PC817C transfer ratio at 5 mA (rank C is 2 to 4)
+.param THALF=500u      ; time spent at each input level
+
+* ---------------------------------------------------------------- models
+* Generic parameters, not a manufacturer's file for the parts fitted.
+.model Q3904 NPN(IS=6.734f BF=416 VAF=74 IKF=66.8m ISE=6.734f NE=1.259 BR=0.74
++ RB=10 RC=1 CJC=3.6p MJC=0.31 CJE=4.5p MJE=0.26 TF=301p TR=240n)
+.model Q3906 PNP(IS=1.41f BF=180 VAF=18.7 IKF=80m ISE=0 NE=1.5 BR=4.98
++ RB=10 RC=2.5 CJC=9.7p MJC=0.58 CJE=8.1p MJE=0.38 TF=179p TR=34n)
+.model D4148 D(IS=2.52n N=1.752 RS=0.568 CJO=4p TT=20n)
+
+* PC817 approximation.  Pins as on the part: 1 anode, 2 cathode, 3 emitter,
+* 4 collector.  The LED current sets a photocurrent in the transistor base.
+* The transfer ratio falls at low LED current as IF/(IF + 1 mA): about 60 % of
+* its 5 mA value at 1 mA, 30 % at 0.33 mA.  Check this against the datasheet
+* curve; the 5 V results depend on it more than on anything else here.
+.subckt PC817 1 2 3 4 CTR=3
+D1 1 a DLED
+VS a 2 0
+.model DLED D(IS=1e-16 N=1.5 RS=2 CJO=30p TT=100n)
+BPH 4 b I = {CTR/400*1.2} * max(i(VS),0) * max(i(VS),0) / (max(i(VS),0) + 1m)
+Q1 4 b 3 QPH
+.model QPH NPN(IS=1e-14 BF=400 VAF=200 CJC=10p CJE=20p TF=3n TR=1u)
+.ends
+
+* LM339 section: open-collector output, about 1 us response
+.subckt LM339 inp inn out
+BC c 0 V = 0.5 + 0.5*tanh((v(inn) - v(inp))/2m)
+RC c d 1k
+CC d 0 1n
+S1 out 0 d 0 SOC
+.model SOC SW(VT=0.5 VH=0.05 RON=100 ROFF=100Meg)
+.ends
+
+* --------------------------------------------------------------- circuit
+VPA pa 0 {VA}
+VPB pb 0 {VB}
+VIN in 0 PULSE({VIH} 0 {THALF} 100n 100n {THALF} {2*THALF})
+VLV level 0 {VTH}
+
+* input and LED current source
+R27 in  inp 10k
+D37 inp pa  D4148
+D38 0   inp D4148
+XU1 inp level k LM339
+R23 pa  b33 47k
+Q33 pa  b33 e33 Q3904
+R49 e33 an  {RLED}
+D29 b33 m   D4148
+D30 m   an  D4148
+VLED an an1 0
+
+* optocoupler and receiver
+VPC pb  pc  0
+XU2 an1 k em pc PC817 CTR={CTR}
+R88 em  0   1k
+Q45 c45 em  0   Q3904
+R92 pb  c45 10k
+
+* OUT+
+R96  c45 b52 10k
+Q52  pb  b52 outp Q3904
+Q53  0   b52 outp Q3906
+R100 outp 0 10k
+
+* OUT-
+R104 c45 b57 100k
+Q57  c57 b57 pb Q3906
+R108 c57 0   10k
+R112 c57 b64 10k
+Q64  pb  b64 outn Q3904
+Q65  0   b64 outn Q3906
+R116 outn 0 10k
+
+.option reltol=1e-3 method=gear
+.save v(in) v(em) v(c45) v(outp) v(outn) i(VLED) i(VPC) v(pc) v(k)
+.tran 0.2u {4*THALF} 0 0.2u
+
+.csparam th={THALF}
+.csparam mid={VB/2}
+
+.control
+run
+* input goes low at 1 and 3 x THALF, high at 2 x THALF
+let t1 = th
+let t2 = 2*th
+let ta = 1.95*th
+let tb = 2.95*th
+echo
+echo "=== input LOW (LED on): OUT+ should be low, OUT- high"
+meas tran led_current   find i(VLED) at=$&ta
+meas tran opto_current  find i(VPC)  at=$&ta
+meas tran q45_collector find v(c45)  at=$&ta
+meas tran outp_low      find v(outp) at=$&ta
+meas tran outn_high     find v(outn) at=$&ta
+let popto = i(VPC)*(v(pc) - v(em))
+meas tran opto_power    find popto   at=$&ta
+echo
+echo "=== input HIGH (LED off): OUT+ should be high, OUT- low"
+meas tran outp_high     find v(outp) at=$&tb
+meas tran outn_low      find v(outn) at=$&tb
+echo
+if outp_low > mid | outn_high < mid
+  echo "*** CHANNEL DOES NOT SWITCH: the optocoupler current is too small to"
+  echo "*** turn Q45 on.  It needs about 0.65 mA.  Lower RLED or raise VA."
+else
+echo "=== delay from input edge to output crossing half of VB"
+let mid1 = mid
+meas tran x1 when v(outp)=$&mid1 fall=1 td=$&t1
+meas tran x2 when v(outn)=$&mid1 rise=1 td=$&t1
+meas tran x3 when v(outp)=$&mid1 rise=1 td=$&t2
+meas tran x4 when v(outn)=$&mid1 fall=1 td=$&t2
+let outp_fall_us = (x1 - t1)*1e6
+let outn_rise_us = (x2 - t1)*1e6
+let outp_rise_us = (x3 - t2)*1e6
+let outn_fall_us = (x4 - t2)*1e6
+print outp_fall_us outn_rise_us outp_rise_us outn_fall_us
+end
+if $?batchmode = 0
+  plot v(in) v(outp) v(outn)
+  plot i(VLED) i(VPC)
+end
+.endc
+.end
